@@ -51,7 +51,7 @@
 <br>
 
 <div align="center">
-  <img src="./assets/linguagens.svg" alt="Ranking das linguagens mais usadas" width="720" />
+  <img src="./assets/linguagens.svg" alt="Ranking das linguagens mais usadas" width="520" />
 </div>
 <br>
 
