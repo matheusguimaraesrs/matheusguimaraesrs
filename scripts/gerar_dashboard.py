@@ -57,9 +57,9 @@ def desenhar(tamanhos, contagem, analisados):
     partes = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{altura}" '
         f'viewBox="0 0 720 {altura}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">',
-        f'<rect x="0.5" y="0.5" width="719" height="{altura - 1}" rx="14" fill="#0d1117" stroke="#30363d"/>',
+        f'<rect x="0.5" y="0.5" width="719" height="{altura - 1}" rx="14" fill="#2b313a" stroke="#4b5361"/>',
         '<text x="32" y="44" fill="#f0f6fc" font-size="18" font-weight="700">Linguagens mais usadas</text>',
-        f'<text x="32" y="66" fill="#8b949e" font-size="12">{analisados} repositórios públicos e privados · por volume de código</text>',
+        f'<text x="32" y="66" fill="#b1bac4" font-size="12">{analisados} repositórios públicos e privados · por volume de código</text>',
     ]
     for i, (lang, n) in enumerate(ranking):
         y = 108 + 48 * i
@@ -67,13 +67,13 @@ def desenhar(tamanhos, contagem, analisados):
         qtd = contagem[lang]
         pct = f"{100 * fatia:.1f}".replace(".", ",")
         partes += [
-            f'<text x="32" y="{y}" fill="#8b949e" font-size="13">#{i + 1}</text>',
+            f'<text x="32" y="{y}" fill="#b1bac4" font-size="13">#{i + 1}</text>',
             f'<circle cx="76" cy="{y - 4}" r="5" fill="{cor}"/>',
             f'<text x="90" y="{y}" fill="#f0f6fc" font-size="14" font-weight="700">{escape(lang)}</text>',
-            f'<rect x="220" y="{y - 9}" width="300" height="8" rx="4" fill="#21262d"/>',
+            f'<rect x="220" y="{y - 9}" width="300" height="8" rx="4" fill="#434b57"/>',
             f'<rect x="220" y="{y - 9}" width="{max(8, 300 * fatia):.2f}" height="8" rx="4" fill="{cor}"/>',
             f'<text x="590" y="{y}" fill="#f0f6fc" font-size="14" text-anchor="end">{pct}%</text>',
-            f'<text x="688" y="{y}" fill="#8b949e" font-size="12" text-anchor="end">{qtd} repo{"s" if qtd > 1 else ""}</text>',
+            f'<text x="688" y="{y}" fill="#b1bac4" font-size="12" text-anchor="end">{qtd} repo{"s" if qtd > 1 else ""}</text>',
         ]
     partes.append("</svg>")
     return "\n".join(partes)
