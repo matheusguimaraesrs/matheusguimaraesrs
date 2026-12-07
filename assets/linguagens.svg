@@ -1,40 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="324" viewBox="0 0 720 324" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-<rect x="0.5" y="0.5" width="719" height="323" rx="14" fill="#0d1117" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+<rect x="0.5" y="0.5" width="719" height="419" rx="14" fill="#0d1117" stroke="#30363d"/>
 <text x="32" y="44" fill="#f0f6fc" font-size="18" font-weight="700">Linguagens mais usadas</text>
-<text x="32" y="66" fill="#8b949e" font-size="12">14 repositórios públicos · por volume de código</text>
+<text x="32" y="66" fill="#8b949e" font-size="12">17 repositórios públicos e privados · por volume de código</text>
 <clipPath id="barra"><rect x="32" y="84" width="656" height="10" rx="5"/></clipPath>
 <g clip-path="url(#barra)"><rect x="32" y="84" width="656" height="10" fill="#21262d"/>
-<rect x="32.00" y="84" width="388.03" height="10" fill="#9b4f96"/>
-<rect x="420.03" y="84" width="212.60" height="10" fill="#5c6bc0"/>
-<rect x="632.62" y="84" width="51.99" height="10" fill="#e76f00"/>
-<rect x="684.62" y="84" width="3.38" height="10" fill="#f1e05a"/>
+<rect x="32.00" y="84" width="366.26" height="10" fill="#9b4f96"/>
+<rect x="398.26" y="84" width="196.13" height="10" fill="#3178c6"/>
+<rect x="594.38" y="84" width="81.34" height="10" fill="#5c6bc0"/>
+<rect x="675.72" y="84" width="9.34" height="10" fill="#e76f00"/>
+<rect x="685.06" y="84" width="2.11" height="10" fill="#3572a5"/>
+<rect x="687.18" y="84" width="0.82" height="10" fill="#f1e05a"/>
 </g>
 <text x="32" y="132" fill="#8b949e" font-size="13">#1</text>
 <circle cx="76" cy="128" r="5" fill="#9b4f96"/>
 <text x="90" y="132" fill="#f0f6fc" font-size="14" font-weight="700">C#</text>
 <rect x="220" y="123" width="300" height="8" rx="4" fill="#21262d"/>
-<rect x="220" y="123" width="177.45" height="8" rx="4" fill="#9b4f96"/>
-<text x="590" y="132" fill="#f0f6fc" font-size="14" text-anchor="end">59,2%</text>
-<text x="688" y="132" fill="#8b949e" font-size="12" text-anchor="end">4 repos</text>
+<rect x="220" y="123" width="167.50" height="8" rx="4" fill="#9b4f96"/>
+<text x="590" y="132" fill="#f0f6fc" font-size="14" text-anchor="end">55,8%</text>
+<text x="688" y="132" fill="#8b949e" font-size="12" text-anchor="end">5 repos</text>
 <text x="32" y="180" fill="#8b949e" font-size="13">#2</text>
-<circle cx="76" cy="176" r="5" fill="#5c6bc0"/>
-<text x="90" y="180" fill="#f0f6fc" font-size="14" font-weight="700">C</text>
+<circle cx="76" cy="176" r="5" fill="#3178c6"/>
+<text x="90" y="180" fill="#f0f6fc" font-size="14" font-weight="700">TypeScript</text>
 <rect x="220" y="171" width="300" height="8" rx="4" fill="#21262d"/>
-<rect x="220" y="171" width="97.22" height="8" rx="4" fill="#5c6bc0"/>
-<text x="590" y="180" fill="#f0f6fc" font-size="14" text-anchor="end">32,4%</text>
-<text x="688" y="180" fill="#8b949e" font-size="12" text-anchor="end">6 repos</text>
+<rect x="220" y="171" width="89.69" height="8" rx="4" fill="#3178c6"/>
+<text x="590" y="180" fill="#f0f6fc" font-size="14" text-anchor="end">29,9%</text>
+<text x="688" y="180" fill="#8b949e" font-size="12" text-anchor="end">1 repo</text>
 <text x="32" y="228" fill="#8b949e" font-size="13">#3</text>
-<circle cx="76" cy="224" r="5" fill="#e76f00"/>
-<text x="90" y="228" fill="#f0f6fc" font-size="14" font-weight="700">Java</text>
+<circle cx="76" cy="224" r="5" fill="#5c6bc0"/>
+<text x="90" y="228" fill="#f0f6fc" font-size="14" font-weight="700">C</text>
 <rect x="220" y="219" width="300" height="8" rx="4" fill="#21262d"/>
-<rect x="220" y="219" width="23.78" height="8" rx="4" fill="#e76f00"/>
-<text x="590" y="228" fill="#f0f6fc" font-size="14" text-anchor="end">7,9%</text>
-<text x="688" y="228" fill="#8b949e" font-size="12" text-anchor="end">1 repo</text>
+<rect x="220" y="219" width="37.20" height="8" rx="4" fill="#5c6bc0"/>
+<text x="590" y="228" fill="#f0f6fc" font-size="14" text-anchor="end">12,4%</text>
+<text x="688" y="228" fill="#8b949e" font-size="12" text-anchor="end">7 repos</text>
 <text x="32" y="276" fill="#8b949e" font-size="13">#4</text>
-<circle cx="76" cy="272" r="5" fill="#f1e05a"/>
-<text x="90" y="276" fill="#f0f6fc" font-size="14" font-weight="700">JavaScript</text>
+<circle cx="76" cy="272" r="5" fill="#e76f00"/>
+<text x="90" y="276" fill="#f0f6fc" font-size="14" font-weight="700">Java</text>
 <rect x="220" y="267" width="300" height="8" rx="4" fill="#21262d"/>
-<rect x="220" y="267" width="8.00" height="8" rx="4" fill="#f1e05a"/>
-<text x="590" y="276" fill="#f0f6fc" font-size="14" text-anchor="end">0,5%</text>
-<text x="688" y="276" fill="#8b949e" font-size="12" text-anchor="end">3 repos</text>
+<rect x="220" y="267" width="8.00" height="8" rx="4" fill="#e76f00"/>
+<text x="590" y="276" fill="#f0f6fc" font-size="14" text-anchor="end">1,4%</text>
+<text x="688" y="276" fill="#8b949e" font-size="12" text-anchor="end">1 repo</text>
+<text x="32" y="324" fill="#8b949e" font-size="13">#5</text>
+<circle cx="76" cy="320" r="5" fill="#3572a5"/>
+<text x="90" y="324" fill="#f0f6fc" font-size="14" font-weight="700">Python</text>
+<rect x="220" y="315" width="300" height="8" rx="4" fill="#21262d"/>
+<rect x="220" y="315" width="8.00" height="8" rx="4" fill="#3572a5"/>
+<text x="590" y="324" fill="#f0f6fc" font-size="14" text-anchor="end">0,3%</text>
+<text x="688" y="324" fill="#8b949e" font-size="12" text-anchor="end">1 repo</text>
+<text x="32" y="372" fill="#8b949e" font-size="13">#6</text>
+<circle cx="76" cy="368" r="5" fill="#f1e05a"/>
+<text x="90" y="372" fill="#f0f6fc" font-size="14" font-weight="700">JavaScript</text>
+<rect x="220" y="363" width="300" height="8" rx="4" fill="#21262d"/>
+<rect x="220" y="363" width="8.00" height="8" rx="4" fill="#f1e05a"/>
+<text x="590" y="372" fill="#f0f6fc" font-size="14" text-anchor="end">0,1%</text>
+<text x="688" y="372" fill="#8b949e" font-size="12" text-anchor="end">4 repos</text>
 </svg>
