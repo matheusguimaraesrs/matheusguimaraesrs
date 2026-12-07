@@ -53,24 +53,16 @@ def coletar():
 def desenhar(tamanhos, contagem, analisados):
     total = sum(tamanhos.values())
     ranking = tamanhos.most_common(6)
-    altura = 132 + 48 * len(ranking)
+    altura = 108 + 48 * len(ranking)
     partes = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{altura}" '
         f'viewBox="0 0 720 {altura}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">',
         f'<rect x="0.5" y="0.5" width="719" height="{altura - 1}" rx="14" fill="#0d1117" stroke="#30363d"/>',
         '<text x="32" y="44" fill="#f0f6fc" font-size="18" font-weight="700">Linguagens mais usadas</text>',
         f'<text x="32" y="66" fill="#8b949e" font-size="12">{analisados} repositórios públicos e privados · por volume de código</text>',
-        '<clipPath id="barra"><rect x="32" y="84" width="656" height="10" rx="5"/></clipPath>',
-        '<g clip-path="url(#barra)"><rect x="32" y="84" width="656" height="10" fill="#21262d"/>',
     ]
-    x = 32.0
-    for lang, n in ranking:
-        largura = 656 * n / total
-        partes.append(f'<rect x="{x:.2f}" y="84" width="{largura:.2f}" height="10" fill="{CORES.get(lang, "#8b949e")}"/>')
-        x += largura
-    partes.append("</g>")
     for i, (lang, n) in enumerate(ranking):
-        y = 132 + 48 * i
+        y = 108 + 48 * i
         cor, fatia = CORES.get(lang, "#8b949e"), n / total
         qtd = contagem[lang]
         pct = f"{100 * fatia:.1f}".replace(".", ",")
