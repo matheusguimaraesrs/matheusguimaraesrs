@@ -33,11 +33,31 @@ def api(caminho):
         raise SystemExit(f"A API do GitHub respondeu {erro.code}.") from None
 
 
-def coletar():
+def listar(afiliacao):
     repos, pagina = [], 1
-    while lote := api(f"/user/repos?affiliation=owner&per_page=100&page={pagina}"):
+    while lote := api(f"/user/repos?affiliation={afiliacao}&per_page=100&page={pagina}"):
         repos += lote
         pagina += 1
+    return repos
+
+
+def da_organizacao():
+    """Repositórios da organização em que o dono do token tem ao menos um commit."""
+    # O nome vem de um secret: o código é público e a participação na organização pode não ser.
+    org = os.getenv("DASHBOARD_ORG", "").lower()
+    if not org:
+        raise SystemExit("Defina o secret DASHBOARD_ORG (login da organização).")
+    repos = [r for r in listar("organization_member") if r["owner"]["login"].lower() == org]
+    if not repos:
+        raise SystemExit("O token não enxerga nenhum repositório da organização.")
+    usuario = api("/user")["login"]
+    # size 0 = repositório vazio, para o qual a API de commits responde erro.
+    return [r for r in repos
+            if r["size"] and api(f"/repos/{r['full_name']}/commits?author={usuario}&per_page=1")]
+
+
+def coletar():
+    repos = listar("owner") + da_organizacao()
     tamanhos, contagem, analisados = Counter(), Counter(), 0
     for repo in repos:
         if repo["fork"]:

@@ -16,6 +16,7 @@ jobs:
       - run: python3 scripts/gerar_dashboard.py
         env:
           DASHBOARD_TOKEN: ${{ secrets.DASHBOARD_TOKEN }}
+          DASHBOARD_ORG: ${{ secrets.DASHBOARD_ORG }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
