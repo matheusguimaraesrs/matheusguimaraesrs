@@ -49,8 +49,15 @@
     <img width="40" height="40" alt="Docker" src="./assets/docker.svg" />
 </div>
 <br>
+<br>
 
 <div align="center">
+  <samp>
+    <b>Ranking:</b> 
+  </samp>
+  
+  <br>
+  <br>  
   <img src="./assets/linguagens.svg" alt="Ranking das linguagens mais usadas" width="520" />
 </div>
 <br>
