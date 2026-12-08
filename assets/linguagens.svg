@@ -6,14 +6,14 @@
 <circle cx="62" cy="82" r="5" fill="#9b4f96"/>
 <text x="74" y="86" fill="#f0f6fc" font-size="13" font-weight="700">C#</text>
 <rect x="216" y="77" width="150" height="8" rx="4" fill="#434b57"/>
-<rect x="216" y="77" width="83.70" height="8" rx="4" fill="#9b4f96"/>
+<rect x="216" y="77" width="83.77" height="8" rx="4" fill="#9b4f96"/>
 <text x="430" y="86" fill="#f0f6fc" font-size="13" text-anchor="end">55,8%</text>
 <text x="496" y="86" fill="#b1bac4" font-size="12" text-anchor="end">5 repos</text>
 <text x="24" y="118" fill="#b1bac4" font-size="13">#2</text>
 <circle cx="62" cy="114" r="5" fill="#3178c6"/>
 <text x="74" y="118" fill="#f0f6fc" font-size="13" font-weight="700">TypeScript</text>
 <rect x="216" y="109" width="150" height="8" rx="4" fill="#434b57"/>
-<rect x="216" y="109" width="44.85" height="8" rx="4" fill="#3178c6"/>
+<rect x="216" y="109" width="44.86" height="8" rx="4" fill="#3178c6"/>
 <text x="430" y="118" fill="#f0f6fc" font-size="13" text-anchor="end">29,9%</text>
 <text x="496" y="118" fill="#b1bac4" font-size="12" text-anchor="end">1 repo</text>
 <text x="24" y="150" fill="#b1bac4" font-size="13">#3</text>
