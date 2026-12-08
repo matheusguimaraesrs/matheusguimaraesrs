@@ -1,0 +1,2 @@
+# O script que gera o dashboard não conta no ranking de linguagens.
+scripts/gerar_dashboard.py linguist-vendored
