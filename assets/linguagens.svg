@@ -13,14 +13,14 @@
 <circle cx="62" cy="114" r="5" fill="#3178c6"/>
 <text x="74" y="118" fill="#f0f6fc" font-size="13" font-weight="700">TypeScript</text>
 <rect x="216" y="109" width="150" height="8" rx="4" fill="#434b57"/>
-<rect x="216" y="109" width="43.25" height="8" rx="4" fill="#3178c6"/>
+<rect x="216" y="109" width="43.24" height="8" rx="4" fill="#3178c6"/>
 <text x="430" y="118" fill="#f0f6fc" font-size="13" text-anchor="end">28,8%</text>
 <text x="496" y="118" fill="#b1bac4" font-size="12" text-anchor="end">1 repo</text>
 <text x="24" y="150" fill="#b1bac4" font-size="13">#3</text>
 <circle cx="62" cy="146" r="5" fill="#5c6bc0"/>
 <text x="74" y="150" fill="#f0f6fc" font-size="13" font-weight="700">C</text>
 <rect x="216" y="141" width="150" height="8" rx="4" fill="#434b57"/>
-<rect x="216" y="141" width="23.75" height="8" rx="4" fill="#5c6bc0"/>
+<rect x="216" y="141" width="23.76" height="8" rx="4" fill="#5c6bc0"/>
 <text x="430" y="150" fill="#f0f6fc" font-size="13" text-anchor="end">15,8%</text>
 <text x="496" y="150" fill="#b1bac4" font-size="12" text-anchor="end">9 repos</text>
 <text x="24" y="182" fill="#b1bac4" font-size="13">#4</text>
