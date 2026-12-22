@@ -41,15 +41,16 @@ def listar(afiliacao):
     return repos
 
 
-def da_organizacao():
-    """Repositórios da organização em que o dono do token tem ao menos um commit."""
-    # O nome vem de um secret: o código é público e a participação na organização pode não ser.
-    org = os.getenv("DASHBOARD_ORG", "").lower()
-    if not org:
-        raise SystemExit("Defina o secret DASHBOARD_ORG (login da organização).")
-    repos = [r for r in listar("organization_member") if r["owner"]["login"].lower() == org]
-    if not repos:
-        raise SystemExit("O token não enxerga nenhum repositório da organização.")
+def das_organizacoes():
+    """Repositórios das organizações em que o dono do token tem ao menos um commit."""
+    # Os nomes vêm de um secret: o código é público e a participação nas organizações pode não ser.
+    orgs = {o.strip().lower() for o in os.getenv("DASHBOARD_ORG", "").split(",") if o.strip()}
+    if not orgs:
+        raise SystemExit("Defina o secret DASHBOARD_ORG (logins das organizações, separados por vírgula).")
+    repos = [r for r in listar("organization_member") if r["owner"]["login"].lower() in orgs]
+    # Só a contagem: o log é público e o nome da organização não pode aparecer nele.
+    if faltando := len(orgs - {r["owner"]["login"].lower() for r in repos}):
+        raise SystemExit(f"O token não enxerga nenhum repositório de {faltando} organização(ões) do DASHBOARD_ORG.")
     usuario = api("/user")["login"]
     # size 0 = repositório vazio, para o qual a API de commits responde erro.
     return [r for r in repos
@@ -57,7 +58,7 @@ def da_organizacao():
 
 
 def coletar():
-    repos = listar("owner") + da_organizacao()
+    repos = listar("owner") + das_organizacoes()
     tamanhos, contagem, analisados = Counter(), Counter(), 0
     for repo in repos:
         if repo["fork"]:

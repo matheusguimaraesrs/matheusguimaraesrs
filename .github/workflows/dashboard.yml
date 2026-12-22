@@ -2,7 +2,7 @@ name: Atualizar dashboard de linguagens
 
 on:
   schedule:
-    - cron: "17 */12 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
